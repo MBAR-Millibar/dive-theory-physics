@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { CookieSettingsLink } from "@/components/cookie-banner"
 
 export function Footer() {
   return (
@@ -25,6 +26,8 @@ export function Footer() {
             <Link href="https://millibar.io/imprint" className="hover:text-foreground transition-colors">
               Imprint
             </Link>
+            {" | "}
+            <CookieSettingsLink className="hover:text-foreground transition-colors" />
           </p>
           <p className="mt-4 text-muted-foreground">{new Date().getFullYear()} © Millibar Technologies UG - All Rights Reserved</p>
         </div>

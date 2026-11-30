@@ -98,6 +98,14 @@ export const translations = {
     common: {
       backToHome: "Back to Home",
     },
+    // Cookie consent banner
+    cookies: {
+      text: "With your consent we use Google Analytics cookies to see how Millibar websites are used. Your choice applies to millibar.io and all its subdomains, and you can change it at any time under “Cookie settings”.",
+      accept: "Accept",
+      decline: "Decline",
+      privacy: "Privacy policy",
+      settings: "Cookie settings",
+    },
     // Theory sections
     theory: {
       pressure: {
@@ -590,6 +598,14 @@ export const translations = {
     // Common
     common: {
       backToHome: "Torna alla Home",
+    },
+    // Cookie consent banner
+    cookies: {
+      text: "Con il tuo consenso utilizziamo i cookie di Google Analytics per capire come vengono utilizzati i siti web di Millibar. La tua scelta vale per millibar.io e tutti i suoi sottodomini e puoi modificarla in qualsiasi momento in “Impostazioni cookie”.",
+      accept: "Accetta",
+      decline: "Rifiuta",
+      privacy: "Informativa sulla privacy",
+      settings: "Impostazioni cookie",
     },
     // Theory sections
     theory: {
@@ -1102,6 +1118,14 @@ export const translations = {
     common: {
       backToHome: "Zurück zur Startseite",
     },
+    // Cookie consent banner
+    cookies: {
+      text: "Mit deiner Einwilligung verwenden wir Google-Analytics-Cookies, um zu sehen, wie die Millibar-Websites genutzt werden. Deine Wahl gilt für millibar.io und alle Subdomains, und du kannst sie jederzeit unter „Cookie-Einstellungen“ ändern.",
+      accept: "Akzeptieren",
+      decline: "Ablehnen",
+      privacy: "Datenschutzerklärung",
+      settings: "Cookie-Einstellungen",
+    },
     // Theory sections
     theory: {
       pressure: {
@@ -1591,6 +1615,14 @@ export const translations = {
     common: {
       backToHome: "Retour à l'Accueil",
     },
+    // Cookie consent banner
+    cookies: {
+      text: "Avec votre consentement, nous utilisons les cookies de Google Analytics pour savoir comment les sites web de Millibar sont utilisés. Votre choix s'applique à millibar.io et à tous ses sous-domaines, et vous pouvez le modifier à tout moment sous « Paramètres des cookies ».",
+      accept: "Accepter",
+      decline: "Refuser",
+      privacy: "Politique de confidentialité",
+      settings: "Paramètres des cookies",
+    },
     // Theory sections
     theory: {
       pressure: {
@@ -2079,6 +2111,14 @@ export const translations = {
     // Common
     common: {
       backToHome: "Volver al Inicio",
+    },
+    // Cookie consent banner
+    cookies: {
+      text: "Con tu consentimiento utilizamos cookies de Google Analytics para ver cómo se usan los sitios web de Millibar. Tu elección se aplica a millibar.io y a todos sus subdominios, y puedes cambiarla en cualquier momento en «Configuración de cookies».",
+      accept: "Aceptar",
+      decline: "Rechazar",
+      privacy: "Política de privacidad",
+      settings: "Configuración de cookies",
     },
     // Theory sections
     theory: {

@@ -1,6 +1,5 @@
 import type React from "react"
 import type { Metadata } from "next"
-import Script from "next/script"
 import { Inter, Roboto_Mono } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import { Suspense } from "react"
@@ -9,6 +8,7 @@ import { Footer } from "@/components/footer"
 import { QuestCta } from "@/components/quest-cta"
 import { I18nProvider } from "@/lib/i18n/context"
 import { CookieBanner } from "@/components/cookie-banner"
+import { GoogleAnalytics } from "@/components/google-analytics"
 
 const inter = Inter({
   subsets: ["latin"],
@@ -37,24 +37,13 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} ${robotoMono.variable}`}>
       <body className="font-sans antialiased">
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-Y0V9Z9XVY2"
-          strategy="afterInteractive"
-        />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-Y0V9Z9XVY2');
-          `}
-        </Script>
         <I18nProvider>
           <Suspense fallback={null}>{children}</Suspense>
           <Analytics />
           <QuestCta />
           <Footer />
           <CookieBanner />
+          <GoogleAnalytics />
         </I18nProvider>
       </body>
     </html>
