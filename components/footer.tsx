@@ -30,6 +30,7 @@ export function Footer() {
             <CookieSettingsLink className="hover:text-foreground transition-colors" />
           </p>
           <p className="mt-4 text-muted-foreground">{new Date().getFullYear()} © Millibar Technologies UG - All Rights Reserved</p>
+          <p className="mt-1 text-muted-foreground">millibar.io® is a registered EU trademark of MBAR - Millibar Technologies UG (haftungsbeschränkt).</p>
         </div>
       </div>
     </footer>
